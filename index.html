@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>TANASH DIGITAL</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f5;--card:#fff;--text:#1d2a22;--muted:#5d6b62;--brand:#1f7a4d;--brand2:#e8f3ec;--line:#dde5df;--accent:#f2b134;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a15;--card:#1b261f;--text:#e9f1ec;--muted:#9fb0a5;--brand:#4cc38a;--brand2:#22362a;--line:#2b3a31;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121a15;--card:#1b261f;--text:#e9f1ec;--muted:#9fb0a5;--brand:#4cc38a;--brand2:#22362a;--line:#2b3a31;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Tajawal",Tahoma,Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:20px;color:var(--brand);white-space:nowrap}
+nav{display:flex;gap:18px;align-items:center}
+nav a{color:var(--muted);font-weight:500;white-space:nowrap}
+.cart{background:var(--brand2);color:var(--brand);padding:6px 12px;border-radius:20px;font-weight:700;font-size:14px}
+.hero{background:linear-gradient(135deg,var(--brand),#2fa56b);color:#fff;border-radius:20px;margin:20px 0;padding:36px 22px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:clamp(24px,6vw,38px)}
+.hero p{margin:0 auto 18px;max-width:520px;opacity:.95}
+.btn{display:inline-block;background:var(--accent);color:#1d2a22;font:inherit;font-weight:700;border:0;border-radius:12px;padding:11px 22px;cursor:pointer}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:8px}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;font-weight:500}
+h2{font-size:24px;margin:28px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.pcard:hover{transform:translateY(-3px)}
+.cover{height:130px;display:flex;align-items:center;justify-content:center;font-size:56px;background:var(--brand2)}
+.pbody{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tag{font-size:12px;color:var(--brand);font-weight:700}
+.pbody h3{margin:0;font-size:17px}
+.pbody p{margin:0;color:var(--muted);font-size:14px;flex:1}
+.price{font-weight:800;font-size:18px;color:var(--brand)}
+.detail{display:grid;gap:20px;grid-template-columns:1fr;margin:20px 0}
+@media(min-width:760px){.detail{grid-template-columns:1fr 1fr}}
+.big{height:260px;border-radius:18px;font-size:96px;display:flex;align-items:center;justify-content:center;background:var(--brand2)}
+.detail ul{padding-inline-start:20px;color:var(--muted)}
+.note{background:var(--brand2);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:14px;color:var(--brand)}
+.crumb{margin-top:16px;color:var(--muted);font-size:14px}
+.row{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}.row .ic{font-size:34px}.row .info{flex:1;min-width:0}.row .info b{display:block}.qty{display:flex;align-items:center;gap:8px;margin-top:6px}.qty button{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:18px;cursor:pointer}.del{background:none;border:0;color:#c0392b;cursor:pointer;font:inherit}.total{display:flex;justify-content:space-between;font-size:20px;font-weight:800;padding:14px 0}.empty{text-align:center;padding:40px 0;color:var(--muted)}
+.form label{display:block;font-weight:700;margin:12px 0 4px}.form input,.form textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}.err{color:#c0392b;font-size:13px;min-height:18px}.sum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}.sum div{display:flex;justify-content:space-between;gap:8px;padding:3px 0}.ok{text-align:center;padding:30px 0}.ok .big2{font-size:64px}
+@media(max-width:520px){.hm{display:none}.logo{font-size:17px}.bar{height:auto;flex-wrap:wrap;padding:8px 16px;row-gap:6px}nav{width:100%;justify-content:space-between;gap:10px}nav a{font-size:14px}.cart{padding:5px 9px;font-size:13px}}
+footer{margin-top:40px;padding:22px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="#home" dir="ltr">📚 TANASH DIGITAL</a>
+  <nav><a class="hm" href="#home">الرئيسية</a><a href="#products">المنتجات</a><a class="cart" href="#cart">🛒 السلة (<span id="cc">0</span>)</a></nav>
+</div></header>
+<main class="wrap" id="app"></main>
+<footer><div class="wrap">جميع الحقوق محفوظة © <span dir="ltr">TANASH DIGITAL</span> — بيانات تجريبية · <a href="#admin" style="text-decoration:underline">لوحة التحكم</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+const SB_URL='https://cjzaaikbkqatbejnrora.supabase.co';
+const SB_KEY='sb_publishable_aVZ3MGX_aeq_7epCHFjtng_TA7L2B2z';
+const sb=supabase.createClient(SB_URL,SB_KEY);
+const app=document.getElementById('app');
+const fmt=n=>n+' ر.س';
+const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const en=s=>s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+let ALL=[],PRODUCTS=[],loadErr=false,cart=[],orders=[],lastOrder=null,busy=false;
+let adminOk=false,adminTab='products',editId=null,delArm=null;
+try{cart=JSON.parse(localStorage.getItem('cart')||'[]')}catch(e){cart=[]}
+const mapP=r=>({id:r.id,title:r.title,cat:r.category,price:Number(r.price),icon:r.icon,desc:r.description,features:r.features||[],active:r.active});
+async function loadProducts(){const {data,error}=await sb.from('products').select('*').order('id');loadErr=!!error;ALL=(data||[]).map(mapP);PRODUCTS=ALL.filter(p=>p.active);cart=cart.filter(i=>PRODUCTS.some(p=>p.id===i.id));save()}
+function updateCount(){const c=document.getElementById('cc');if(c)c.textContent=cart.reduce((s,i)=>s+i.q,0)}
+function save(){try{localStorage.setItem('cart',JSON.stringify(cart))}catch(e){}updateCount()}
+function cartTotal(){return cart.reduce((s,i)=>s+PRODUCTS.find(p=>p.id===i.id).price*i.q,0)}
+function addToCart(id){const i=cart.find(x=>x.id===id);if(i)i.q++;else cart.push({id,q:1});save();document.getElementById('n').hidden=false}
+function changeQty(id,d){const i=cart.find(x=>x.id===id);if(!i)return;i.q+=d;if(i.q<1)cart=cart.filter(x=>x.id!==id);save();route()}
+function removeItem(id){cart=cart.filter(x=>x.id!==id);save();route()}
+function card(p){return `<a class='pcard' href='#product-${p.id}'><div class='cover'>${esc(p.icon)}</div><div class='pbody'><span class='tag'>${esc(p.cat)}</span><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><div class='price'>${fmt(p.price)}</div></div></a>`}
+function grid(l){return l.length?`<div class='grid'>${l.map(card).join('')}</div>`:`<div class='empty'>${loadErr?'تعذّر تحميل المنتجات. تحقق من الاتصال وأعد المحاولة.':'لا توجد منتجات حاليًا.'}</div>`}
+function home(){return `<section class='hero'><h1>منتجات رقمية تصلك فورًا</h1><p>كتيبات وقوالب ودورات بتصميم احترافي، حمّلها بعد الشراء مباشرة.</p><a class='btn' href='#products'>تصفّح المنتجات</a></section><div class='perks'><div class='perk'>⚡ تحميل فوري</div><div class='perk'>🔒 تسوق آمن</div><div class='perk'>💬 دعم بالعربية</div></div><h2>أحدث المنتجات</h2>${grid(PRODUCTS.slice(0,3))}<p style='text-align:center;margin-top:20px'><a class='btn' href='#products'>عرض كل المنتجات</a></p>`}
+function products(){return `<h2>كل المنتجات</h2>${grid(PRODUCTS)}`}
+function product(id){const p=PRODUCTS.find(x=>x.id===id);if(!p)return `<h2>المنتج غير موجود</h2><a class='btn' href='#products'>العودة للمنتجات</a>`;
+return `<div class='crumb'><a href='#home'>الرئيسية</a> ‹ <a href='#products'>المنتجات</a> ‹ ${esc(p.title)}</div><div class='detail'><div class='big'>${esc(p.icon)}</div><div><span class='tag'>${esc(p.cat)}</span><h1 style='margin:4px 0'>${esc(p.title)}</h1><div class='price' style='font-size:26px'>${fmt(p.price)}</div><p>${esc(p.desc)}</p><ul>${p.features.map(f=>`<li>${esc(f)}</li>`).join('')}</ul><button class='btn' onclick='addToCart(${p.id})'>أضف إلى السلة</button><div class='note' id='n' hidden>✅ تمت الإضافة إلى السلة. <a href='#cart' style='text-decoration:underline'>عرض السلة</a></div></div></div>`}
+function cartPage(){if(!cart.length)return `<h2>سلة المشتريات</h2><div class='empty'><div style='font-size:56px'>🛒</div><p>سلتك فارغة حاليًا.</p><a class='btn' href='#products'>تصفّح المنتجات</a></div>`;
+const rows=cart.map(i=>{const p=PRODUCTS.find(x=>x.id===i.id);return `<div class='row'><div class='ic'>${esc(p.icon)}</div><div class='info'><b>${esc(p.title)}</b><span class='price'>${fmt(p.price*i.q)}</span><div class='qty'><button onclick='changeQty(${p.id},1)' aria-label='زيادة'>+</button><span>${i.q}</span><button onclick='changeQty(${p.id},-1)' aria-label='نقصان'>−</button><button class='del' style='width:auto;border:0' onclick='removeItem(${p.id})'>حذف</button></div></div></div>`}).join('');
+return `<h2>سلة المشتريات</h2>${rows}<div class='total'><span>الإجمالي</span><span class='price'>${fmt(cartTotal())}</span></div><a class='btn' style='display:block;text-align:center' href='#checkout'>إتمام الطلب</a>`}
+function checkoutPage(){if(!cart.length)return `<h2>إتمام الطلب</h2><div class='empty'><p>سلتك فارغة.</p><a class='btn' href='#products'>تصفّح المنتجات</a></div>`;
+const lines=cart.map(i=>{const p=PRODUCTS.find(x=>x.id===i.id);return `<div><span>${esc(p.title)} × ${i.q}</span><span>${fmt(p.price*i.q)}</span></div>`}).join('');
+return `<h2>إتمام الطلب</h2><div class='sum'>${lines}<div style='font-weight:800;border-top:1px solid var(--line);margin-top:6px;padding-top:8px'><span>الإجمالي</span><span class='price'>${fmt(cartTotal())}</span></div></div><div class='form'><label for='fn'>الاسم الكامل</label><input id='fn' autocomplete='name'><div class='err' id='e1'></div><label for='fp'>رقم الجوال</label><input id='fp' type='tel' inputmode='tel' dir='ltr' style='text-align:right' autocomplete='tel'><div class='err' id='e2'></div><label for='fe'>البريد الإلكتروني</label><input id='fe' type='email' dir='ltr' style='text-align:right' autocomplete='email'><div class='err' id='e3'></div><label for='ft'>ملاحظات (اختياري)</label><textarea id='ft' rows='3'></textarea><div class='note'>🔒 هذا متجر تجريبي: لن يتم أي دفع حقيقي.</div><div class='err' id='e4'></div><button id='sbtn' class='btn' style='width:100%;margin-top:12px' onclick='submitOrder()'>تأكيد الطلب</button></div>`}
+async function submitOrder(){if(busy)return;const v=id=>document.getElementById(id).value.trim();const name=v('fn'),em=v('fe'),ph=en(v('fp')).replace(/[\s-]/g,'');let ok=true;const set=(id,m)=>{document.getElementById(id).textContent=m;if(m)ok=false};
+set('e1',name.length<3?'الرجاء كتابة الاسم (3 أحرف على الأقل).':'');
+set('e2',/^\+?\d{9,15}$/.test(ph)?'':'رقم الجوال غير صحيح (من 9 إلى 15 رقمًا).');
+set('e3',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)?'':'البريد الإلكتروني غير صحيح.');
+if(!ok)return;
+busy=true;const btn=document.getElementById('sbtn');btn.disabled=true;btn.textContent='جارٍ الإرسال...';
+const {data,error}=await sb.rpc('place_order',{p_name:name,p_phone:ph,p_email:em,p_notes:v('ft'),p_items:cart.map(i=>({id:i.id,q:i.q}))});
+busy=false;
+if(error||!data){btn.disabled=false;btn.textContent='تأكيد الطلب';document.getElementById('e4').textContent='تعذّر إرسال الطلب. حاول مرة أخرى.';return}
+lastOrder={id:data,name,items:cart.map(i=>{const p=PRODUCTS.find(x=>x.id===i.id);return{title:p.title,q:i.q,price:p.price}}),total:cartTotal()};
+cart=[];save();location.hash='done'}
+function donePage(){const o=lastOrder;if(!o)return `<div class='empty'><p>لا يوجد طلب حديث.</p><a class='btn' href='#products'>تصفّح المنتجات</a></div>`;
+return `<div class='ok'><div class='big2'>✅</div><h2>تم استلام طلبك</h2><p>رقم الطلب: <b dir='ltr'>${esc(o.id)}</b></p><p>شكرًا ${esc(o.name)}، هذا طلب تجريبي ولم يتم أي دفع.</p></div><div class='sum'>${o.items.map(i=>`<div><span>${esc(i.title)} × ${i.q}</span><span>${fmt(i.price*i.q)}</span></div>`).join('')}<div style='font-weight:800'><span>الإجمالي</span><span>${fmt(o.total)}</span></div></div><p style='text-align:center'><a class='btn' href='#products'>متابعة التسوق</a></p>`}
+/* ===== لوحة التحكم ===== */
+async function checkAdmin(){const {data:{session}}=await sb.auth.getSession();if(!session){adminOk=false;return}const {data}=await sb.rpc('is_admin');adminOk=data===true}
+async function loadAdmin(){await loadProducts();const {data}=await sb.from('orders').select('*').order('id',{ascending:false});orders=data||[]}
+async function adminLogin(){const er=document.getElementById('ae');er.textContent='';const {error}=await sb.auth.signInWithPassword({email:document.getElementById('ae1').value.trim(),password:document.getElementById('ap').value});
+if(error){er.textContent='البريد أو كلمة المرور غير صحيحة.';return}
+await checkAdmin();if(!adminOk){await sb.auth.signOut();er.textContent='هذا الحساب ليس حساب إدارة.';return}
+await loadAdmin();route()}
+async function adminLogout(){await sb.auth.signOut();adminOk=false;editId=null;orders=[];route()}
+function setTab(t){adminTab=t;editId=null;delArm=null;route()}
+function fillForm(){const p=ALL.find(x=>x.id===editId)||{title:'',cat:'',price:'',icon:'📦',desc:'',features:[]};const s=(id,v)=>{document.getElementById(id).value=v};s('pt',p.title);s('pc',p.cat);s('pp',p.price);s('pi',p.icon);s('pd',p.desc);s('pf',p.features.join('\n'))}
+async function saveProduct(){const v=id=>document.getElementById(id).value.trim();const title=v('pt'),price=parseFloat(en(v('pp')));const pe=document.getElementById('pe');
+if(title.length<2){pe.textContent='اكتب اسم المنتج.';return}
+if(!(price>0)){pe.textContent='اكتب سعرًا صحيحًا أكبر من صفر.';return}
+const row={title,category:v('pc')||'عام',price,icon:v('pi')||'📦',description:v('pd'),features:v('pf').split('\n').map(x=>x.trim()).filter(Boolean)};
+const {error}=editId?await sb.from('products').update(row).eq('id',editId):await sb.from('products').insert(row);
+if(error){pe.textContent='تعذّر الحفظ.';return}
+editId=null;await loadProducts();route()}
+async function deleteProduct(id){if(delArm!==id){delArm=id;route();return}delArm=null;await sb.from('products').delete().eq('id',id);await loadProducts();route()}
+async function setStatus(id,v){const {error}=await sb.from('orders').update({status:v}).eq('id',id);if(error){await loadAdmin();route()}}
+function adminPage(){
+if(!adminOk)return `<div class='form' style='max-width:420px;margin:30px auto'><h2>لوحة التحكم</h2><label for='ae1'>البريد الإلكتروني</label><input id='ae1' type='email' dir='ltr' style='text-align:right'><label for='ap'>كلمة المرور</label><input id='ap' type='password' dir='ltr'><div class='err' id='ae'></div><button class='btn' style='width:100%' onclick='adminLogin()'>دخول</button></div>`;
+const sales=orders.filter(o=>o.status!=='ملغي').reduce((s,o)=>s+Number(o.total),0);
+const tb=(t,l)=>`<button class='btn' style='flex:1;${adminTab===t?'':'opacity:.55'}' onclick='setTab("${t}")'>${l}</button>`;
+const head=`<div style='display:flex;justify-content:space-between;align-items:center'><h2>لوحة التحكم</h2><button class='del' onclick='adminLogout()'>خروج</button></div><div class='perks'><div class='perk'>المنتجات<br><b>${ALL.length}</b></div><div class='perk'>الطلبات<br><b>${orders.length}</b></div><div class='perk'>المبيعات<br><b>${fmt(sales)}</b></div></div><div style='display:flex;gap:8px;margin:12px 0'>${tb('products','المنتجات')}${tb('orders','الطلبات')}</div>`;
+if(adminTab==='orders'){if(!orders.length)return head+`<div class='empty'>لا توجد طلبات بعد.</div>`;
+return head+orders.map(o=>`<div class='sum'><div><b dir='ltr'>${esc(o.order_no)}</b><span>${esc(new Date(o.created_at).toLocaleString('ar'))}</span></div><div><span>${esc(o.name)}</span><span dir='ltr'>${esc(o.phone)}</span></div><div><span dir='ltr'>${esc(o.email)}</span></div>${o.items.map(t=>`<div style='color:var(--muted)'><span>${esc(t.title)} × ${t.q}</span><span>${fmt(t.price*t.q)}</span></div>`).join('')}${o.notes?`<div style='color:var(--muted)'>ملاحظات: ${esc(o.notes)}</div>`:''}<div style='font-weight:800'><span>الإجمالي</span><span>${fmt(o.total)}</span></div><div><span>الحالة</span><select onchange='setStatus(${o.id},this.value)' style='font:inherit;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text)'>${['جديد','قيد التنفيذ','مكتمل','ملغي'].map(s=>`<option ${o.status===s?'selected':''}>${s}</option>`).join('')}</select></div></div>`).join('')}
+if(editId!==null)return head+`<div class='form'><h3>${editId?'تعديل منتج':'إضافة منتج'}</h3><label for='pt'>اسم المنتج</label><input id='pt'><label for='pc'>التصنيف</label><input id='pc'><label for='pp'>السعر (ر.س)</label><input id='pp' inputmode='decimal'><label for='pi'>رمز تعبيري (إيموجي)</label><input id='pi'><label for='pd'>الوصف</label><textarea id='pd' rows='3'></textarea><label for='pf'>المميزات (كل ميزة في سطر)</label><textarea id='pf' rows='4'></textarea><div class='err' id='pe'></div><div style='display:flex;gap:8px'><button class='btn' style='flex:1' onclick='saveProduct()'>حفظ</button><button class='btn' style='flex:1;background:var(--brand2);color:var(--brand)' onclick='editId=null;route()'>إلغاء</button></div></div>`;
+return head+`<button class='btn' style='width:100%;margin-bottom:12px' onclick='editId=0;route()'>＋ إضافة منتج</button>`+ALL.map(p=>`<div class='row'><div class='ic'>${esc(p.icon)}</div><div class='info'><b>${esc(p.title)}</b><span class='price'>${fmt(p.price)}</span><div class='qty'><button style='width:auto;padding:0 12px' onclick='editId=${p.id};route()'>تعديل</button><button class='del' style='width:auto;border:0' onclick='deleteProduct(${p.id})'>${delArm===p.id?'تأكيد الحذف؟':'حذف'}</button></div></div></div>`).join('')}
+function route(){const h=location.hash.slice(1)||'home';let html;
+if(h==='cart')html=cartPage();else if(h==='checkout')html=checkoutPage();else if(h==='done')html=donePage();else if(h==='admin')html=adminPage();else if(h==='products')html=products();else if(h.startsWith('product-'))html=product(parseInt(h.slice(8),10));else html=home();
+app.innerHTML=html;updateCount();if(h==='admin'&&adminOk&&editId!==null&&adminTab==='products')fillForm();window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+(async()=>{app.innerHTML=`<div class='empty'>جارٍ التحميل...</div>`;await loadProducts();await checkAdmin();if(adminOk)await loadAdmin();route()})();
+</script>
+</body>
+</html>
